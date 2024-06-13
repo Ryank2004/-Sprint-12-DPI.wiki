@@ -59,3 +59,9 @@ Ik moet nu een partial maken die dan gerenderd word wanneer er op een knop word 
 </div>
 
 ```
+
+## 📅 04/12/2024
+
+### Client-side button functionality
+
+
