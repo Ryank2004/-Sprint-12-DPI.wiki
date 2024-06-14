@@ -1,7 +1,7 @@
 ## 📅 14/06/2024 User Test
 
 <div style="display: flex; align-items: flex-start;">
-  <img src="https://github.com/Ryank2004/-Sprint-12-DPI/assets/25478764/156e8399-ed7b-4512-b74d-1d9c154bf760" alt="Screenshot 2024-06-14 at 11 10 02" style="margin-right: 20px; width: 200px; height: auto;">
+  <img width="267" src="https://github.com/Ryank2004/-Sprint-12-DPI/assets/25478764/156e8399-ed7b-4512-b74d-1d9c154bf760" alt="Screenshot 2024-06-14 at 11 10 02" style="margin-right: 20px; height: auto;">
   <div>
     <p>Dit is de tekst die naast de afbeelding staat. Je kunt hier meerdere alinea's toevoegen of andere inhoud zoals lijsten, koppen, enzovoort.</p>
     <p>Meer tekst naast de afbeelding. Zorg ervoor dat je voldoende ruimte laat voor de afbeelding.</p>
