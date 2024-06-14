@@ -20,3 +20,9 @@ Het verliep dus zoals ik hoopte, maar vroeg nog even door voor meer feedback. Ik
 Taak 2: Ze vond gelijk de afsluitknop van een hoofdstuk. Niks aan doen dus.
 
 **Test met Koen**
+
+Taak 1: Koen klikte gelijk op het plusje na het lezen van de inleiding. Toch wou ik hem even vragen of een ouder persoon dit ook duidelijk zo vinden. "Ik zou nog wel iets erbij zetten om het duidelijker te maken dat de gebruiker op het plusje moet klikken" zei Koen. 
+Hij merkte nog op dat het een beetje verwarrend is dat er nummer voor de hoofdstukken staan, omdat je dan bij 4 kan beginnen en wilt zoeken naar nummer 1. 
+Het is geen chronologisch verhaal, maar de opdrachtgever heeft het mij zo opgeleverd. Ik vroeg Koen of ik de nummers beter kon weglaten of juist te verduidelijken bij de knoppen. Hij vond dat weglaten een betere optie is, omdat het een onnodige toevoeging is.
+
+Taak 2: Hij klikte gelijk op de afsluitknop van een hoofdstuk en vond het zeer duidelijk.
