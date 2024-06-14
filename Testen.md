@@ -13,3 +13,10 @@ Scenario 2: Je bent klaar met het lezen van een hoofdstuk over luchtvervuiling, 
 
 **Test met Sammy**
 
+Taak 1: Na het lezen klikte ze gelijk op een plusje om een hoofdstuk te openen.
+
+Het verliep dus zoals ik hoopte, maar vroeg nog even door voor meer feedback. Ik vroeg of ze dacht dat de "normale" gebruiker de plusjes ook duidelijk zou vinden. Misschien moet ik een regel na de inleiding zetten met "klik op (plus-button) om meer te lezen". Sammy vond het niet perse nodig maar het kan ook geen kwaad.
+
+Taak 2: Ze vond gelijk de afsluitknop van een hoofdstuk. Niks aan doen dus.
+
+**Test met Koen**
