@@ -1,5 +1,7 @@
 ## 📅 14/06/2024 User Test
 
+<img width="278" alt="Screenshot 2024-06-14 at 11 10 02" src="https://github.com/Ryank2004/-Sprint-12-DPI/assets/25478764/156e8399-ed7b-4512-b74d-1d9c154bf760">
+
 **Taken**
 
 Taak 1: De gebruiker kan verschillende hoofdstukken lezen over de luchtvervuiling in Nederland.<br>
