@@ -4,7 +4,7 @@ De eerste dag van de sprint! Vandaag ben ik langs DPI geweest voor een [briefing
 
 ## 📅 04/06/2024
 
-Vandaag ga ik beginnen met het opzetten van mijn project en een plan van aanpak maken. Ik ga kijken wat de DPI precies heeft meegegeven in het Figma bestand. Zie de ontwerpen hier: [Ontwerpen]()
+Vandaag ga ik beginnen met het opzetten van mijn project en een plan van aanpak maken. Ik ga kijken wat de DPI precies heeft meegegeven in het Figma bestand. Zie de ontwerpen hier: [Ontwerpen](https://github.com/Ryank2004/-Sprint-12-DPI/wiki/Ontwerpen)
 
 ## 📅 04/07/2024
 
