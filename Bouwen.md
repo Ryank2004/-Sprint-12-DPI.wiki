@@ -135,3 +135,11 @@ Om te zorgen dat het een pop-up wordt op desktop heb ik deze CSS geschreven in d
 Nu ziet het er zo uit:
 
 <img width="1094" alt="Screenshot 2024-06-19 at 11 11 16" src="https://github.com/Ryank2004/-Sprint-12-DPI/assets/25478764/9fc58d8b-30a7-4b2c-8497-0fedf1dc1a6f">
+
+## 📅 04/17/2024 SVG hover
+
+Nu de data goed word geladen zowel server als client-side ga ik verder aan de hover functie. 
+Ik ga gebruik maken van de greyscale filter, want de opdrachtgever heeft niet alles aangeleverd
+
+
+
