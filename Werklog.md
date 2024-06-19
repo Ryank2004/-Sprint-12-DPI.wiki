@@ -12,7 +12,7 @@ Ik heb alle data ingeladen die ik nodig heb. Eigenlijk heb ik dus de eerste laag
 
 ## 📅 10/07/2024
 
-Vandaag maak ik een begin aan de svg. Ik ga het plaatje neerzetten en de knoppen maken. Deze knoppen moeten elk een ander hoofdstuk laten zien. Dit doe ik client-side door een dynamische partial. Server-side werkt het ook alleen word de gebruiker dan doorgestuurd naar een andere pagina. Zie hier hoe ik dat doe: [Bouwen]()
+Vandaag maak ik een begin aan de svg. Ik ga het plaatje neerzetten en de knoppen maken. Deze knoppen moeten elk een ander hoofdstuk laten zien. Dit doe ik client-side door een dynamische partial. Server-side werkt het ook alleen word de gebruiker dan doorgestuurd naar een andere pagina. Zie hier hoe ik dat doe: [Bouwen](https://github.com/Ryank2004/-Sprint-12-DPI/wiki/Bouwen)
 
 ## 📅 12/07/2024
 
@@ -20,4 +20,4 @@ Ik ben bezig met het mooi maken van de pop-ups van data. Ook moet ik nadenken ov
 
 ## 📅 15/07/2024
 
-Het maken van de pop-ups met data! Check: [Bouwen]()
+Het maken van de pop-ups met data! Check: [Bouwen](https://github.com/Ryank2004/-Sprint-12-DPI/wiki/Bouwen)
