@@ -1,6 +1,6 @@
 ## 📅 03/06/2024
 
-De eerste dag van de sprint! Vandaag ben ik langs DPI geweest voor een [briefing]() van de nieuwe opdracht. Samen met ons groepje hebben we een debriefing geschreven en opgestuurd om te kijken of we de opdracht goed begrijpen. Lees bij [Analyseren]() onze debriefing.
+De eerste dag van de sprint! Vandaag ben ik langs DPI geweest voor een [briefing](https://github.com/Ryank2004/-Sprint-12-DPI/wiki/Analyseren) van de nieuwe opdracht. Samen met ons groepje hebben we een debriefing geschreven en opgestuurd om te kijken of we de opdracht goed begrijpen. Lees bij [Analyseren](https://github.com/Ryank2004/-Sprint-12-DPI/wiki/Analyseren) onze debriefing.
 
 ## 📅 04/06/2024
 
