@@ -33,3 +33,8 @@ Hij merkte nog op dat het een beetje verwarrend is dat er nummer voor de hoofdst
 Het is geen chronologisch verhaal, maar de opdrachtgever heeft het mij zo opgeleverd. Ik vroeg Koen of ik de nummers beter kon weglaten of juist te verduidelijken bij de knoppen. Hij vond dat weglaten een betere optie is, omdat het een onnodige toevoeging is.
 
 Taak 2: Hij klikte gelijk op de afsluitknop van een hoofdstuk en vond het zeer duidelijk.
+
+## 📅 20/06/2024 Sprint Review
+
+Vandaag was de spinreview met de opdrachtgever. Simone was erg tevreden met mijn oplevering. Wat ik had gemaakt zag er goed uit en nette code. Jammer dat ik niet de hover functie kon maken, maar ze snapte zelf ook dat het lastig was. Er werd ook een stageplek aangeboden aan het eind. Een goede optie om te hebben!
+
